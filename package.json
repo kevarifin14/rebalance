@@ -1,0 +1,14 @@
+{
+  "name": "rebalance",
+  "version": "1.0.0",
+  "description": "Automatically rebalance a crypto portfolio to target allocations",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "status": "node index.js status",
+    "plan": "node index.js plan",
+    "execute": "node index.js execute"
+  },
+  "keywords": ["crypto", "portfolio", "rebalance", "solana", "moonpay"],
+  "license": "MIT"
+}
